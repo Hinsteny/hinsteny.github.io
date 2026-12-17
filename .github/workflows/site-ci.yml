@@ -28,3 +28,6 @@ jobs:
 
       - name: Static check
         run: node scripts/check.mjs
+
+      - name: Site tests
+        run: node --test
