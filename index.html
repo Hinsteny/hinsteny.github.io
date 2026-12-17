@@ -3,14 +3,34 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Hinsteny 的个人主页" />
-    <title>hinsteny.github.io</title>
+    <meta name="description" content="Hinsteny 的个人主页与博客" />
+    <title>Hinsteny 的个人主页</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
+    <header class="site-header">
+      <nav class="site-nav" aria-label="主导航">
+        <a href="./" aria-current="page">首页</a>
+        <a href="./blog/">博客</a>
+        <a href="./about/">关于</a>
+      </nav>
+    </header>
     <main>
-      <h1>hinsteny.github.io</h1>
-      <p>Hinsteny 的个人主页</p>
+      <h1>Hinsteny 的个人主页</h1>
+      <p>你好，我是 Hinsteny，这里记录我的个人介绍、学习笔记与技术文章。</p>
+      <p class="actions">
+        <a class="button" href="./blog/">阅读博客</a>
+        <a class="button secondary" href="./about/">关于我</a>
+      </p>
+      <section class="latest">
+        <h2>最新文章</h2>
+        <ul class="post-list">
+          <li>
+            <a href="./blog/first-post.html">搭建纯静态个人主页：第一篇博客</a>
+            <p class="meta">2026-12-17</p>
+          </li>
+        </ul>
+      </section>
       <p class="meta">© <span id="year">2026</span> hinsteny.github.io</p>
     </main>
     <script type="module" src="./main.js"></script>
